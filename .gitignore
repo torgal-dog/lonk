@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+.lonk-local-data.json
+dist/
+.DS_Store

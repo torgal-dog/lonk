@@ -1,0 +1,20 @@
+{
+  "name": "lonk",
+  "version": "1.0.0",
+  "description": "Lightweight, self-hosted Linktree / LinkStack alternative built for Cloudflare Workers (Free Plan).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:local": "node scripts/dev-local.mjs",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/lonk.test.ts",
+    "typecheck": "tsc --noEmit",
+    "hash-password": "node scripts/hash-password.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.10.0"
+  }
+}

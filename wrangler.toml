@@ -1,0 +1,29 @@
+name = "lonk"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+# Keep variables you set in the Cloudflare Dashboard on every deploy.
+# Secrets (ADMIN_PASSWORD, SESSION_SECRET) are always preserved.
+keep_vars = true
+
+# Cloudflare Workers KV namespace for storing your profile & links.
+#
+# CLI (recommended): run `npx wrangler kv namespace create LONK_KV`, then uncomment
+#                    `id` below and paste the returned ID.
+# Dashboard / Git:   leave `id` commented out. Wrangler (v4.45+) then creates the
+#                    namespace automatically on the first deploy and reuses it
+#                    afterwards, so nothing in this file needs editing or committing.
+[[kv_namespaces]]
+binding = "LONK_KV"
+# id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+# Optional: for `npx wrangler dev --remote`
+# preview_id = "REPLACE_WITH_YOUR_PREVIEW_KV_NAMESPACE_ID"
+
+# Optional plain-text variables. For secrets like ADMIN_PASSWORD use
+# `npx wrangler secret put ADMIN_PASSWORD` (or `.dev.vars` for local `wrangler dev`).
+# [vars]
+# SITE_TITLE = "Lonk"
+
+# Uncomment to disable the public *.workers.dev URL (e.g. when using a custom domain):
+# workers_dev = false
+# preview_urls = false

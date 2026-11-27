@@ -1,0 +1,9 @@
+# Copy this file to `.dev.vars` for local development with `npm run dev` (wrangler dev).
+# NEVER commit `.dev.vars` to git.
+
+# Required: Your admin login password (plain text, or PBKDF2 hash from `npm run hash-password`).
+ADMIN_PASSWORD="change-me-to-a-strong-password"
+
+# Optional: Custom secret key for signing session cookies.
+# If omitted, Lonk derives one securely from ADMIN_PASSWORD.
+# SESSION_SECRET="another-long-random-string"
